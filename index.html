@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OptiVault Systems | clean & professional</title>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #f0f5fa 0%, #e2ecf5 100%);
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+      line-height: 1.5;
+      color: #1a2c3a;
+    }
+
+    /* main card – exactly one page, clean & compact (option1 style) */
+    .one-page {
+      max-width: 1100px;
+      width: 100%;
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 3rem 3rem 2rem 2rem;
+      box-shadow: 0 30px 50px rgba(0, 20, 30, 0.15), 0 10px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.7);
+    }
+
+    /* header area – exactly as the photo: OPTIVAULT + SYSTEMS */
+    .brand-header {
+      background: #0b1e2b;         /* deep tech tone, like a vault */
+      padding: 2.5rem 2rem 1.8rem 2rem;
+      text-align: center;
+      border-bottom: 5px solid #3a9b8f;  /* subtle teal accent */
+    }
+
+    .brand-name {
+      font-size: 4.5rem;
+      font-weight: 800;
+      letter-spacing: 5px;
+      word-break: keep-all;
+      color: #ffffff;
+      text-shadow: 0 4px 10px rgba(58, 155, 143, 0.3);
+      line-height: 1.1;
+    }
+
+    .brand-systems {
+      font-size: 2.2rem;
+      font-weight: 400;
+      letter-spacing: 8px;
+      color: #b0dfd8;
+      margin-top: -0.2rem;
+      text-transform: uppercase;
+      border-top: 2px solid rgba(58, 155, 143, 0.5);
+      display: inline-block;
+      padding-top: 0.5rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+
+    /* tagline / atmosphere – clean & simple */
+    .trust-line {
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 300;
+      color: #1e4a5a;
+      background: rgba(255,255,255,0.7);
+      padding: 0.9rem 2rem;
+      border-bottom: 1px solid #cbdbe6;
+      backdrop-filter: blur(4px);
+    }
+
+    .trust-line i {
+      color: #3a9b8f;
+      margin: 0 8px;
+    }
+
+    /* core offerings — exactly the three: Computer Repair, CCTV, Solar */
+    .services-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 3rem 2.5rem;
+    }
+
+    .service-card {
+      flex: 1 1 240px;
+      max-width: 300px;
+      background: white;
+      border-radius: 2rem;
+      padding: 2rem 1.2rem 2rem 1.2rem;
+      text-align: center;
+      box-shadow: 0 15px 25px -8px rgba(0,40,50,0.15);
+      transition: all 0.2s ease;
+      border: 1px solid #e9f0f5;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -8px #244b5a50;
+      border-color: #3a9b8f;
+    }
+
+    /* icons – clean and readable */
+    .service-card i {
+      font-size: 3.5rem;
+      color: #1e5668;
+      margin-bottom: 1.2rem;
+    }
+
+    .service-card h3 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: #0a3140;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-desc {
+      font-size: 1rem;
+      color: #235f6b;
+      background: #e3f0f0;
+      border-radius: 40px;
+      padding: 0.4rem 1rem;
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-weight: 500;
+    }
+
+    /* subtle secondary info */
+    .service-tag {
+      font-size: 0.9rem;
+      color: #4f717d;
+      margin-top: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    /* clean bottom bar – contact / vibe */
+    .info-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      background: #102430;
+      color: #d6e7ed;
+      padding: 1.5rem 2.5rem;
+      font-size: 1.1rem;
+      border-top: 3px solid #3a9b8f;
+      gap: 1.5rem;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .info-item i {
+      font-size: 1.7rem;
+      color: #3a9b8f;
+      width: 2rem;
+    }
+
+    .info-item span {
+      font-weight: 300;
+    }
+
+    .emphasis {
+      font-weight: 600;
+      color: white;
+    }
+
+    /* tiny footer – simple, brand color */
+    .footer-note {
+      background: #0b1e2b;
+      color: #7299a8;
+      text-align: center;
+      padding: 0.9rem;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+
+    /* responsive fine-tune */
+    @media (max-width: 650px) {
+      .brand-name { font-size: 3rem; letter-spacing: 3px; }
+      .brand-systems { font-size: 1.5rem; letter-spacing: 5px; }
+      .services-grid { gap: 1.2rem; padding: 2rem 1rem; }
+      .info-bar { flex-direction: column; align-items: center; text-align: center; }
+    }
+
+    @media (max-width: 430px) {
+      .brand-name { font-size: 2.4rem; }
+      .service-card h3 { font-size: 1.7rem; }
+    }
+
+    /* small divider for clean separation */
+    .light-divider {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #b9d8dd, transparent);
+      width: 70%;
+      margin: 0 auto 0.2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="one-page">
+    
+    <!-- top: exactly "OPTIVAULT" / "SYSTEMS" as in the photo (option1) -->
+    <div class="brand-header">
+      <div class="brand-name">OPTIVAULT</div>
+      <div class="brand-systems">SYSTEMS</div>
+    </div>
+
+    <!-- clean tagline – no "as shown", no clipboard (explicitly removed) -->
+    <div class="trust-line">
+      <i class="fas fa-shield-alt"></i>  trusted solutions  <i class="fas fa-tools"></i>
+    </div>
+
+    <!-- ***** three core services – exactly the three from the photo ***** -->
+    <div class="services-grid">
+      
+      <!-- 1) Computer Repair & Maintenance -->
+      <div class="service-card">
+        <i class="fas fa-laptop-medical"></i>
+        <h3>Computer Repair</h3>
+        <div class="service-desc">&amp; Maintenance</div>
+        <div class="service-tag">
+          <i class="fas fa-memory"></i> <span>hardware / software</span>
+        </div>
+      </div>
+      
+      <!-- 2) CCTV Installation -->
+      <div class="service-card">
+        <i class="fas fa-video"></i>
+        <h3>CCTV</h3>
+        <div class="service-desc">Installation</div>
+        <div class="service-tag">
+          <i class="fas fa-shield"></i> <span>security systems</span>
+        </div>
+      </div>
+      
+      <!-- 3) Solar Installation -->
+      <div class="service-card">
+        <i class="fas fa-solar-panel"></i>
+        <h3>Solar</h3>
+        <div class="service-desc">Installation</div>
+        <div class="service-tag">
+          <i class="fas fa-sun"></i> <span>renewable energy</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tutorship heading -->
+    <div style="text-align: center; font-size: 2rem; font-weight: 600; color: #0a3140; margin: 0.5rem 0 1rem 0;">
+      <i class="fas fa-chalkboard-teacher" style="color: #3a9b8f; margin-right: 12px;"></i> Tutorship Programs
+    </div>
+
+    <!-- Tutoring services grid (three cards) -->
+    <div class="services-grid" style="padding-top: 0;">
+      <!-- Cyber Security Tutoring -->
+      <div class="service-card">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Cyber Security</h3>
+        <div class="service-desc">Tutoring</div>
+        <div class="service-tag">
+          <i class="fas fa-lock"></i> <span>ethical hacking, defense</span>
+        </div>
+      </div>
+      <!-- Networking Tutoring -->
+      <div class="service-card">
+        <i class="fas fa-network-wired"></i>
+        <h3>Networking</h3>
+        <div class="service-desc">Tutoring</div>
+        <div class="service-tag">
+          <i class="fas fa-route"></i> <span>CCNA, routing, switching</span>
+        </div>
+      </div>
+      <!-- Computer Repair & Maintenance Tutoring -->
+      <div class="service-card">
+        <i class="fas fa-tools"></i>
+        <h3>Computer Repair</h3>
+        <div class="service-desc">Tutoring</div>
+        <div class="service-tag">
+          <i class="fas fa-memory"></i> <span>hardware, maintenance</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- subtle light divider (clean) -->
+    <div class="light-divider"></div>
+
+    <!-- bottom info bar – contact & trust signals (option1 style) -->
+    <div class="info-bar">
+      <div class="info-item">
+        <i class="fas fa-headset"></i>
+        <span><span class="emphasis">24/7 support</span> — emergency</span>
+      </div>
+      <div class="info-item">
+        <i class="fas fa-certificate"></i>
+        <span><span class="emphasis">certified</span> technicians</span>
+      </div>
+      <div class="info-item">
+        <i class="fas fa-envelope"></i>
+        <span>info@optivault.systems</span>
+      </div>
+      <div class="info-item">
+        <i class="fas fa-phone-alt"></i>
+        <span>(+254) 792-718-518</span>
+      </div>
+    </div>
+    
+    <!-- simple footer note, clean and consistent -->
+    <div class="footer-note">
+      <i class="fas fa-lock" style="color: #3a9b8f; margin-right: 6px;"></i> OPTIVAULT SYSTEMS – your infrastructure partner
+    </div>
+  </div>
+</body>
+</html>
